@@ -1,0 +1,1 @@
+{"model":{"type":"minecraft:select","property":"minecraft:custom_model_data","cases":[{"when":"dinocore:artifact/dino_cookie","model":{"type":"minecraft:model","model":"dinocore:artifact/dino_cookie"}}],"fallback":{"type":"minecraft:model","model":"minecraft:item/cookie"}}}

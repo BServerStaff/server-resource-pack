@@ -1,0 +1,1 @@
+{"model":{"type":"minecraft:select","property":"minecraft:custom_model_data","cases":[{"when":"dinocore:shop/category/misc","model":{"type":"minecraft:model","model":"dinocore:shop/category/misc"}}],"fallback":{"type":"minecraft:model","model":"minecraft:item/command_block_minecart"}}}

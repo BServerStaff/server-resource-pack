@@ -1,0 +1,1 @@
+{"model":{"type":"minecraft:select","property":"minecraft:custom_model_data","cases":[{"when":"dinocore:artifact/siteb_guidebook","model":{"type":"minecraft:model","model":"dinocore:artifact/siteb_guidebook"}}],"fallback":{"type":"minecraft:model","model":"minecraft:item/written_book"}}}

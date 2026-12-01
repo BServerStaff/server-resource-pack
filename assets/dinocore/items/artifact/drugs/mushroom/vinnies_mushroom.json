@@ -1,0 +1,1 @@
+{"model":{"type":"minecraft:select","property":"minecraft:display_context","cases":[{"when":"fixed","model":{"type":"minecraft:model","model":"dinocore:artifact/drugs/mushroom/vinnies_mushroom"}}],"fallback":{"type":"minecraft:model","model":"dinocore:artifact/drugs/mushroom/vinnies_mushroom_gui"}}}

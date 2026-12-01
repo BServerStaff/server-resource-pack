@@ -1,0 +1,1 @@
+{"model":{"type":"minecraft:select","property":"minecraft:custom_model_data","cases":[{"when":"dinocore:artifact/mob_silencer","model":{"type":"minecraft:model","model":"dinocore:artifact/mob_silencer"}}],"fallback":{"type":"minecraft:model","model":"minecraft:item/wooden_hoe"}}}

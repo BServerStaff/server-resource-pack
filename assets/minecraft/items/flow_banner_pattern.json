@@ -1,0 +1,22 @@
+{
+  "model": {
+    "type": "minecraft:select",
+    "property": "minecraft:custom_model_data",
+    "cases": [
+      {
+        "when": [
+          "dinocore:shop/category/season_4_tags",
+          "dinocore:shop/category/season_5_tags"
+        ],
+        "model": {
+          "type": "minecraft:model",
+          "model": "dinocore:shop/category/season_5_tags"
+        }
+      }
+    ],
+    "fallback": {
+      "type": "minecraft:model",
+      "model": "minecraft:item/flow_banner_pattern"
+    }
+  }
+}

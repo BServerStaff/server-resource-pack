@@ -1,0 +1,1 @@
+{"model":{"type":"minecraft:select","property":"minecraft:display_context","fallback":{"type":"minecraft:model","model":"dinocore:artifact/event_token/christmas_2026/held"},"cases":[{"when":["gui","ground"],"model":{"type":"minecraft:model","model":"dinocore:artifact/event_token/christmas_2026/gui"}}]}}
