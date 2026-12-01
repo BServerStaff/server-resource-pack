@@ -191,6 +191,7 @@ Staff can award the items below directly. Check the event announcement or ask th
 | Collection | Items |
 | --- | --- |
 | Placement cups | Diamond Cup (first place), Gold Cup (second place), Iron Cup (third place) |
+| Fishing prize | Fish Trophy |
 | Halloween decorations | Candy Cauldron, Ghost Lamp, Halloween Pumpkin, Spiderweb Corner, Tombstone Hand |
 | Wearable equipment | Bouncy Shoes, Drunk Goggles, Fire Jacket, Legs Of Water Walking, Night Vision Goggles |
 | Novelty items | Catnip, Death Potion (☠), dino cookie, Drugs, Fire Cracker, Knockback Stick, Pipe, Scroll Of Icarian Flight, Stink Bomb, Vinnies Mushroom |
@@ -201,10 +202,8 @@ Some artwork belongs to specially issued items. If you're looking for one of the
 | --- | --- |
 | Festival Ticket | A paper ticket with festival lore. |
 | Glowsticks | Purple, red, blue, green and yellow end-rod designs. |
-| Aero's Engagement Ring and Fish Trophy | Special clocks with their original inscriptions. |
 | Gavel and ☠ Ban Hammer | Maces with the original inscription or specially formatted name. |
 | Premium Banana | A golden carrot with the original premium-banana inscription. For the ordinary cosmetic version, use the anvil name `Banana`. |
-| Kidonthy painting | Requires an **Admin Book**. Its one page reads `painting` on line one and `Kidonthy` on line two. |
 | Bronze, Silver and Gold Medals | Medal artwork is included in the pack. There is no listed shop or crafting route. |
 
 ## Bucket variants
