@@ -106,7 +106,7 @@ Open `/shop` → **Plushies** to buy a specific plushie at the price below, or b
 | Legendary | 196 | Mushroom Brown, Mushroom Red, Peter, Steve, Storm Soldier, Yoga |
 | Mythic | 320 | Dino, User |
 
-**Staff-issued plushies.** Ask staff about availability for Adthony, Baby Dragon, Bruni, Candy Apple, Cappuccino, First Place Trophy, Flower Barrel, Olifant, Second Place Trophy, Third Place Trophy.
+**Staff-issued plushies.** Ask staff about availability for Adthony, Baby Dragon, Bruni, Candy Apple, Cappuccino, First Place Trophy, Flower Barrel, Harry, Livi, NCat, Olifant, Paxo, Prince, Sage, Second Place Trophy, Sky, Third Place Trophy.
 
 ## Tag vouchers
 
