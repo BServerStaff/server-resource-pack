@@ -16,9 +16,10 @@ Put the base item in the left slot of an anvil, enter the name exactly as shown,
 | Beetroot | `Tomato` |
 | Beetroot Soup | `Tomato Soup` |
 | Cooked Salmon | `Ramen` |
+| Cookie | `Gingerbread Man` or `Gingerbread Tree` |
 | Golden Carrot | `Banana` or `Golden Potato` |
 | Honey Bottle | `Livi's Lavender Latte` |
-| Milk Bucket | `Uber Matcha` |
+| Milk Bucket | `Uber Matcha`, `Hot Cocoa Cup`, `Chocolate Milk`, or `Strawberry Milk` |
 | Mushroom Stew | `Site B Coffee ☕` |
 | Pufferfish | `Fish Taco` |
 | Rotten Flesh | `Kebab` |

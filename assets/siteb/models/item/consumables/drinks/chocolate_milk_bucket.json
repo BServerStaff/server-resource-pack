@@ -1,0 +1,7 @@
+{
+	"credit": "Created by pitsvictorysong and modified by pezpizza",
+	"parent": "item/generated",
+	"textures": {
+		"layer0": "siteb:item/consumables/drinks/chocolate_milk_bucket"
+	}
+}
