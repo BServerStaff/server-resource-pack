@@ -48,6 +48,7 @@ Rename a **clock**, hold it and use `/hat` to wear it.
 | --- | --- |
 | Farmer and mushroom hats | `Farmer's Hat`, `Crimson Fungus Hat`, `Warped Fungus Hat`, `Brown Mushroom Hat`, `Red Mushroom Hat` |
 | Novelty hats | `Traffic Cone Hat`, `Unblocker Hat`, `Toilet Paper Hat` |
+| Christmas hats | `Santa Hat`, `Christmas Tree Hat` |
 | Dye-color hats | `<Color> Among Us Hat`, `<Color> Top Hat`, `<Color> Safety Hat`, `<Color> Chef Hat`. For example, `Light Blue Chef Hat`. |
 | Party hats | `Black Purple Party Hat`, `Blue Yellow Party Hat`, `Purple Lime Party Hat`, `Red Party Hat`, `Pink White Party Hat`, `Green Orange Party Hat`, `Blue Pink Party Hat`, `Green Party Hat`, `Purple Pink Party Hat`, `Gray Pink Party Hat` |
 | Player masks | `Adthony Mask`, `Dino Mask`, `Harold Mask`, `Livi Mask`, `NCat Mask`, `Paxo Mask`, `Prince Mask`, `Sage Mask`, `User Mask` |
@@ -107,6 +108,8 @@ Open `/shop` → **Plushies** to buy a specific plushie at the price below, or b
 | Mythic | 320 | Dino, User |
 
 **Staff-issued plushies.** Ask staff about availability for Adthony, Baby Dragon, Bruni, Candy Apple, Cappuccino, First Place Trophy, Flower Barrel, Harry, Livi, NCat, Olifant, Paxo, Prince, Sage, Second Place Trophy, Sky, Third Place Trophy.
+
+**Christmas plushies.** Available during the Christmas event in `/shop` → **Christmas**: Elf (2 styles), Gingerbread, Penguin, Reindeer (2 styles), Robin, Santa (2 styles), Snowman.
 
 ## Tag vouchers
 
@@ -194,6 +197,7 @@ Staff can award the items below directly. Check the event announcement or ask th
 | Placement cups | Diamond Cup (first place), Gold Cup (second place), Iron Cup (third place) |
 | Fishing prize | Fish Trophy |
 | Halloween decorations | Candy Cauldron, Ghost Lamp, Halloween Pumpkin, Spiderweb Corner, Tombstone Hand |
+| Christmas items | Blizzard Cap, Christmas Tree Hat, Elf Nugget, Gift (default and all 16 dye colors), Ice Skates, Infinity Snowball, Old Christmas Sweater, Santa Hat |
 | Wearable equipment | Bouncy Shoes, Drunk Goggles, Fire Jacket, Legs Of Water Walking, Night Vision Goggles |
 | Novelty items | Catnip, Death Potion (☠), dino cookie, Drugs, Fire Cracker, Knockback Stick, Pipe, Scroll Of Icarian Flight, Stink Bomb, Vinnies Mushroom |
 

@@ -1,0 +1,99 @@
+{
+  "sources": [
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:entity/chest/christmas",
+      "sprite": "minecraft:entity/chest/copper"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:entity/chest/christmas",
+      "sprite": "minecraft:entity/chest/copper_exposed"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:entity/chest/christmas_left",
+      "sprite": "minecraft:entity/chest/copper_exposed_left"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:entity/chest/christmas_right",
+      "sprite": "minecraft:entity/chest/copper_exposed_right"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:entity/chest/christmas_left",
+      "sprite": "minecraft:entity/chest/copper_left"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:entity/chest/christmas",
+      "sprite": "minecraft:entity/chest/copper_oxidized"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:entity/chest/christmas_left",
+      "sprite": "minecraft:entity/chest/copper_oxidized_left"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:entity/chest/christmas_right",
+      "sprite": "minecraft:entity/chest/copper_oxidized_right"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:entity/chest/christmas_right",
+      "sprite": "minecraft:entity/chest/copper_right"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:entity/chest/christmas",
+      "sprite": "minecraft:entity/chest/copper_weathered"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:entity/chest/christmas_left",
+      "sprite": "minecraft:entity/chest/copper_weathered_left"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:entity/chest/christmas_right",
+      "sprite": "minecraft:entity/chest/copper_weathered_right"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:entity/chest/christmas",
+      "sprite": "minecraft:entity/chest/ender"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:entity/chest/christmas",
+      "sprite": "minecraft:entity/chest/normal"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:entity/chest/christmas_left",
+      "sprite": "minecraft:entity/chest/normal_left"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:entity/chest/christmas_right",
+      "sprite": "minecraft:entity/chest/normal_right"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:entity/chest/christmas",
+      "sprite": "minecraft:entity/chest/trapped"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:entity/chest/christmas_left",
+      "sprite": "minecraft:entity/chest/trapped_left"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:entity/chest/christmas_right",
+      "sprite": "minecraft:entity/chest/trapped_right"
+    }
+  ]
+}
