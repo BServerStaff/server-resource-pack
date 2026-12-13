@@ -63,11 +63,6 @@
     {
       "type": "minecraft:single",
       "resource": "minecraft:entity/chest/christmas",
-      "sprite": "minecraft:entity/chest/ender"
-    },
-    {
-      "type": "minecraft:single",
-      "resource": "minecraft:entity/chest/christmas",
       "sprite": "minecraft:entity/chest/normal"
     },
     {
